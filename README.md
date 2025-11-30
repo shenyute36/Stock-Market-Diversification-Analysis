@@ -33,19 +33,19 @@ Based on the [Full Analysis Report](stock_market_diversification.pdf):
 ```text
 Stock-Market-Diversification-Analysis/
 │
-├── README.md                          # Project Documentation
-├── stock_market_diversification.pdf   # Full Research Report (PDF)
-├── requirements.txt                   # Python dependencies
+├── README.md                                   # Project Documentation
+├── Stock-Market-Diversification-Analysis.pdf   # Full Research Report (PDF)
+├── requirements.txt                            # Python dependencies
 │
-├── data/                              # [Output] Folder for downloaded CSV data
-├── figures/                           # [Output] Folder for generated plots
+├── data/                                       # [Output] Folder for downloaded CSV data
+├── figures/                                    # [Output] Folder for generated plots
 │
-├── us_code_scrawer.py                 # Scrapes US stock codes from TradingView
-├── download_us_price_all.py           # Downloads all US stock prices
-├── download_us_price_sp500.py         # Downloads S&P 500 prices
-├── download_tw_price_all.py           # Downloads Taiwan stock prices
+├── us_code_scrawer.py                          # Scrapes US stock codes from TradingView
+├── download_us_price_all.py                    # Downloads all US stock prices
+├── download_us_price_sp500.py                  # Downloads S&P 500 prices
+├── download_tw_price_all.py                    # Downloads Taiwan stock prices
 │
-├── offline_diversication_us.py        # Analysis: US Broad Market
-├── offline_diversication_us_DJ30.py   # Analysis: Dow Jones 30
-├── offline_diversication_tw.py        # Analysis: Taiwan Broad Market
-└── offline_diversication_tw_0050.py   # Analysis: Taiwan ETFs
+├── offline_diversication_us.py                 # Analysis: US Broad Market
+├── offline_diversication_us_DJ30.py            # Analysis: Dow Jones 30
+├── offline_diversication_tw.py                 # Analysis: Taiwan Broad Market
+└── offline_diversication_tw_0050.py            # Analysis: Taiwan ETFs
