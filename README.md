@@ -5,7 +5,7 @@ This project presents an empirical analysis of **Modern Portfolio Theory (MPT)**
 
 The results confirm that unsystematic risk decreases asymptotically as the number of assets increases, identifying distinct "systematic risk floors" for different markets.
 
-## Key Features
+## Methodology Summary
 * **Data Acquisition**:
     * **US Market**: By batch price downloading via `yfinance` API.
     * **Taiwan Market**: Retrieved adjusted closing prices for all listed stocks and ETFs using the `FinMind` API.
