@@ -17,7 +17,7 @@ The results confirm that unsystematic risk decreases asymptotically as the numbe
     * Analyzed the "Quality Factor" by comparing S&P 500 constituents vs. the broader market.
 
 ## Key Findings
-Based on the [Full Analysis Report](stock_market_diversification.pdf):
+Based on the [Full Analysis Report](Stock-Market-Diversification-Analysis.pdf):
 
 1.  **Optimal Portfolio Size**: The marginal benefit of diversification diminishes significantly after **20-30 stocks**. This aligns with the classic findings of Evans and Archer (1968).
 2.  **Systematic Risk Floors**:
