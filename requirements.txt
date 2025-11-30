@@ -1,0 +1,8 @@
+pandas
+numpy
+matplotlib
+tqdm
+yfinance
+finmind
+selenium
+webdriver-manager
